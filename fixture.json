@@ -1,0 +1,1 @@
+{"added":[{"id":"c","new_amount_cents":300,"old_amount_cents":null}],"changed":[{"id":"b","new_amount_cents":250,"old_amount_cents":200}],"removed":[{"id":"a","new_amount_cents":null,"old_amount_cents":100}]}
